@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.9"
+  version: "0.7.0"
   python_min: "3.10"
 
 package:
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://github.com/scikit-hep/scikit-hep-testdata/archive/v${{ version }}.tar.gz
-  sha256: 58b6e7b43592e9e00f7da1f11c8fb6a42cfb1b6343dd815250169481f3544ad7
+  sha256: bd5cfd37f2715e7e73b74960373874812fcf84dbfbe0bdf8908666d8b57bcddb
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script:
     env:
